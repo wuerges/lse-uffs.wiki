@@ -2,7 +2,7 @@
 
 
 | Nome | E-mail | Projeto | Patrimônio da CPU |
-|--|--|--|--|
+| ---- | ------ | ------- | ----------------- |
 | Acácia Terra | | | |
 | Ricardo Parizotto | | | |
 | Edimar Martello Júnior | | | |
